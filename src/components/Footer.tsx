@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Facebook, Instagram, Youtube, Mail, Phone } from "lucide-react";
+import { PlayCircle, Camera, Globe, Mail, Phone } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -14,14 +14,14 @@ export default function Footer() {
               Professional Yamaha Expansion Packs, Styles, Tones, and Online Courses for Worship Musicians in India. Elevate your worship experience.
             </p>
             <div className="flex space-x-4 pt-2">
-              <a href="#" className="text-gray-400 hover:text-primary transition-colors">
-                <Youtube className="w-5 h-5" />
+              <a href="#" className="text-gray-400 hover:text-primary transition-colors" aria-label="YouTube">
+                <PlayCircle className="w-5 h-5" />
               </a>
-              <a href="#" className="text-gray-400 hover:text-primary transition-colors">
-                <Instagram className="w-5 h-5" />
+              <a href="#" className="text-gray-400 hover:text-primary transition-colors" aria-label="Instagram">
+                <Camera className="w-5 h-5" />
               </a>
-              <a href="#" className="text-gray-400 hover:text-primary transition-colors">
-                <Facebook className="w-5 h-5" />
+              <a href="#" className="text-gray-400 hover:text-primary transition-colors" aria-label="Facebook">
+                <Globe className="w-5 h-5" />
               </a>
             </div>
           </div>
